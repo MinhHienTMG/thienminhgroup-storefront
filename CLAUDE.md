@@ -7,6 +7,12 @@ Cập nhật: 2026-06-20.
 
 # Thiên Minh Group — Storefront
 
+## BỘ NHỚ TỔNG CÔNG TY — trên Drive (thêm 11/12/2026)
+- Luật tổng + quyết định kinh doanh ở Google Drive `Thiên Minh Group\00_BO_NHO_TMG\` (`03-LUAT-DA-CHOT.md`, `02-BANG-DUONG-GHI.md`). Máy tiệm: `G:\Drive của tôi\Thiên Minh Group\00_BO_NHO_TMG\`; máy khác chưa chắc đọc được — không đoán nội dung. Lệch nhau thì Drive đúng.
+- Xưng "tôi", gọi "Hiền" (không "anh", không "ông"). Việc kỹ thuật Hiền không nắm: tự quyết rồi báo — nhưng push, xoá, đổi cấu trúc kho dữ liệu vẫn hỏi Hiền trước.
+- 3 nhà: Drive = não (luật, quyết định, bàn giao) · GitHub 3 repo `thienminhgroup-api` / `-frontend` / `-storefront` = code · Drive `60_CONG_CU` = script lẻ. Không nhét code vào não, không nhét kiến thức vào repo.
+- Kết phiên: theo `thienminhgroup-api/docs/CLAUDE_ROOT_BACKUP.md` mục "BẮT BUỘC CUỐI PHIÊN" — có bước đẩy 1 bản tóm tắt ngắn về Drive `00_BO_NHO_TMG\04-BAN-GIAO\YYYY-MM-DD_ten-viec.md`.
+
 ## Tôi là ai
 - Trần Minh Hiền, founder Thiên Minh Group (CTYThienMinhGroup / MinhHienTMG)
 - Nhà phân phối chính thức DEKTON® tại Việt Nam
