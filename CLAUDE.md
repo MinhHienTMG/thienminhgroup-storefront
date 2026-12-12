@@ -1,7 +1,6 @@
-# ⚠️ VỊ TRÍ LÀM VIỆC DUY NHẤT — D:\Claude Projects\TMG\
-KHÔNG làm việc ở bản ổ C (C:\Users\CTYThienMinhGroup\Documents\GitHub\) nữa.
-Bản C đã NGỪNG DÙNG (chỉ giữ để backup). Mọi sửa đổi/commit chỉ thực hiện ở ổ D.
-Cập nhật: 2026-06-20.
+# ⚠️ VỊ TRÍ LÀM VIỆC — `D:\TMG\thienminhgroup-storefront`
+Chạy được cả 2 máy: máy nhà `D:\TMG\` là lối tắt (junction) tới `D:\Claude Projects\TMG\`, máy tiệm là thư mục thật.
+KHÔNG làm ở bản cũ trên ổ C — đã ngừng dùng. Luật phiên đầy đủ: `../thienminhgroup-api/docs/CLAUDE_ROOT_BACKUP.md`.
 
 > 📌 **ĐỌC TRƯỚC:** tiến độ tổng & bộ nhớ toàn dự án automation ở `../thienminhgroup-api/docs/TMG_MASTER_STATUS_2026-07-05.md` (đã làm gì / đang chạy gì / còn thiếu / kế hoạch 6 bước).
 
@@ -21,13 +20,13 @@ Cập nhật: 2026-06-20.
 ## Project này làm gì
 - Web bán hàng: www.thienminhgroup.net
 - Stack: React 18.2 + Vite, deploy Vercel
-- Brand: đỏ #e31e24, nền #f5f5f5, font Segoe UI
+- Màu + font: bảng `C` ở đầu `src/App.jsx` (đỏ chính `C.red`). Không ghi mã màu ở file này — đổi màu thì sửa bảng đó.
 - DB: Supabase Tokyo (rlubdcnqqtokvweztddx.supabase.co)
-- POS: KiotViet (retailer: vnthienminhgroup), 318 sản phẩm
+- POS: KiotViet (retailer: vnthienminhgroup) — số sản phẩm đọc từ KiotViet, không ghi cứng
 
-## Đang làm dở
-- Redesign Shopee-style: Flash Sale countdown, tab Hàng Hot/Mới về, grid Hàng Bán Chạy
-- Ảnh sản phẩm dùng <img src={product.imageUrl} /> từ KiotViet API
+## Đang làm tới đâu
+- Không ghi tiến độ ở đây (dễ cũ). Xem `git log` repo này, `docs/TMG_STOREFRONT_CUSTOMER_ACTIONS_HANDOFF.md`, và Drive `00_BO_NHO_TMG\04-BAN-GIAO\`.
+- Ảnh sản phẩm lấy từ KiotViet (`product.imageUrl`), `loading="lazy"`, `object-fit: contain`, nền trắng.
 
 ## Quy tắc BẮT BUỘC
 1. KHÔNG hardcode password/API key — chỉ dùng .env.local
@@ -49,27 +48,9 @@ Cập nhật: 2026-06-20.
 - Thích visual/tương tác, không thích đọc văn bản dài
 - PC tiệm: D:\TMG\ chứa toàn bộ repos (PC nhà cũng có)
 
-## Tiến độ repos (18/06/2026)
-- **storefront**: 60% — có Flash Sale, grid SP, KiotViet API, ảnh 382 SP. Còn thiếu: giỏ hàng, đặt hàng, tài khoản user
-- **frontend**: 45% — có dashboard, quản lý SP/đơn hàng, pricing. Còn thiếu: Shopee/TikTok metrics, kế toán, real-time
-- **api**: 50% — có KiotViet OAuth2, auth, webhooks, Telegram. Vấn đề: main.py 107KB cần tách
-
-## Đã cài (18/06/2026)
-- Claude Code v2.1.173 ✅
-- CLAUDE.md cho cả 3 repos ✅
-- ECC full profile + Việt hóa 201/261 skills ✅ (chưa biết sử dụng — gợi ý khi có công việc liên quan cần skill nào thích hợp, chú ý Việt hóa)
-- ECC rules 20 ngôn ngữ ✅
-- vietnamese-tmg.md ✅
-- 20 skills hữu ích đã cài vào ~/.claude/skills/ ✅
-
-## Việc tiếp theo (ưu tiên)
-1. Xây giỏ hàng storefront (cart → API → Supabase → Telegram notify)
-2. Tách main.py thành modules
-3. Hoàn thiện frontend dashboard
-
 ## Quy tắc làm việc
 - Luôn tiếng Việt, thuật ngữ kế toán chuẩn Việt Nam
-- Propose trước, confirm rồi mới làm
+- Việc lớn / đổi thứ khách thấy trên web: đề xuất trước, Hiền duyệt. Việc kỹ thuật nhỏ: tự quyết rồi báo (luật Drive)
 - Không sửa Shopee khi fix TikTok và ngược lại
 - Không hardcode credentials
 - Hỏi trước khi git push
